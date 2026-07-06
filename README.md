@@ -1,30 +1,33 @@
-# About me
-👋 Hi, I'm Nathan Carpenter!
+# Hi, I'm Nathan
 
-👨‍💻 Tech Enthusiast | 🚀 Web Developer | 🎮 Game Developer
+I'm a Systems Administrator at a community bank in western New York, and I write code in whatever time is left over.
 
-I'm passionate about creating immersive gaming experiences and robust web applications. Here's a bit about what I love to do:
+## Day job
 
-## Web Applications (Front-end):
-- 💻 Using HTMl, CSS, and JavaScript as a base for my web applications.
-- 🌐 Comfortable with Boostrap, JQuery, and Angular.
-- 💡 Familiar with Razor syntax for building Blazor web applications.
+I run IT for a bank across 7 branches, mostly living in Azure, Windows Server, and Entra ID. Some recent stuff:
 
-## Web Applications (Back-end):
-- 🔧 Professional-level C# with understanding and implimenting SOLID, DRY, YAGNI, and KISS design patterns.
-- 💡 Know how to create APIs and how to access APIs for streamlined web apps.
-- 💻 Communicates with databases using MVC and Entity Framework with DBs such as Azure Cosmos, SQL Server, and PostgreSQL.
-- 💾 Industry-level workflow using repository services like Git, GitHub, and GitLabs.
+- Rebuilt internal Wi-Fi around RADIUS/EAP-TLS with certs pushed via AD CS, killing the shared-password problem
+- Stood up a Zabbix stack (Hyper-V + Docker) with SNMP traps for Meraki and Windows Server monitoring, plus SLA reporting for the board
+- Automated Entra onboarding and infrastructure alerts with PowerShell
+- Built a small SQL app to track system access per employee so audits stop being a spreadsheet hunt
 
-## Game Development:
-- 🕹️ I specialize in game development using Unity and Unreal Engine.
-- 💡 Familiar with 2D and 3D workflows using common patterns (singleton, pooling, observer).
-- 🌐 Involved in game jams and created games that produced sales.
+## Side projects
 
-## Connect with Me:
-Let's collaborate and level up our development skills together! Feel free to reach out:
-- 📧 Email: carpenternathan6@gmail.com
-- 🔗 LinkedIn: [Link](https://www.linkedin.com/in/nathan-b-carpenter/)
-- 🕹️ Itch.io: [Link](https://pixel-dust-studio.itch.io)
+Most of what's on this profile is stuff I built for fun or to fix something that annoyed me:
 
-Looking forward to building the future, one line of code at a time! 🚀✨
+- **[Spyfall-Discord-Bot](https://github.com/Nathan-Carpenter-Git/Spyfall-Discord-Bot)** - Discord bot version of the party game Spyfall, built with a friend. Adds 27 locations beyond the original game
+- **[Image-Captioner](https://github.com/Nathan-Carpenter-Git/Image-Captioner)** - small Python tool that batch-captions location art for the Spyfall bot
+- **[Visual-Trajectory-Unity](https://github.com/Nathan-Carpenter-Git/Visual-Trajectory-Unity)**, **[Dusty-Utilities](https://github.com/Nathan-Carpenter-Git/Dusty-Utilities)**, **[Character-Controllers-Unity](https://github.com/Nathan-Carpenter-Git/Character-Controllers-Unity)** - Unity packages I reuse across game projects: trajectory prediction, object pooling, save utilities, 2D/3D character controllers
+- **[Nathan-Portfolio](https://github.com/Nathan-Carpenter-Git/Nathan-Portfolio)** - my portfolio site: ASP.NET Core MVC backend, vanilla JS/Bootstrap frontend
+- **[Fix-VoiceMeeter-Microphone](https://github.com/Nathan-Carpenter-Git/Fix-VoiceMeeter-Microphone)**, **[Empty-Recycle-Bin](https://github.com/Nathan-Carpenter-Git/Empty-Recycle-Bin)** - small PowerShell scripts fixing Windows annoyances
+
+## Tools I reach for
+
+Azure, Entra ID, Windows Server, PowerShell, C#/.NET, Unity, Python, SQL Server, Meraki/Cisco networking
+
+## Elsewhere
+
+- Portfolio: [nathansporfolio.azurewebsites.net](https://nathansporfolio.azurewebsites.net)
+- LinkedIn: [nathan-b-carpenter](https://www.linkedin.com/in/nathan-b-carpenter/)
+- itch.io: [pixel-dust-studio](https://pixel-dust-studio.itch.io)
+- Email: carpenternathan6@gmail.com
