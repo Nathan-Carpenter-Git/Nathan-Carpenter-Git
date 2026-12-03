@@ -4,7 +4,7 @@ I'm a Systems Administrator at a community bank in western New York, and I write
 
 ## Day job
 
-I run IT for a bank across 7 branches, mostly living in Azure, Windows Server, and Entra ID. Some recent stuff:
+I ran IT for a bank across 7 branches, mostly living in Azure, Windows Server, and Entra ID. Some recent stuff:
 
 - Rebuilt internal Wi-Fi around RADIUS/EAP-TLS with certs pushed via AD CS, killing the shared-password problem
 - Stood up a Zabbix stack (Hyper-V + Docker) with SNMP traps for Meraki and Windows Server monitoring, plus SLA reporting for the board
