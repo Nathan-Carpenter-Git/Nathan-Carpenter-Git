@@ -1,7 +1,7 @@
 # Hi, I'm Nathan
 
 I'm an IT engineer based in Raleigh, NC, working mostly with Microsoft 365, Azure, and networking.
-I write code in whatever time is left over.
+I work with agentic AI whenever I have left over time - and I love it!
 
 ## What I build
 
